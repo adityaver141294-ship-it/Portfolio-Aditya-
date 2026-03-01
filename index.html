@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Verma | Linux System Administrator</title>
+    <meta name="description"
+        content="Portfolio of Aditya Verma, a Linux System Administrator with 3+ years of experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+    <div class="noise-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">root@aditya:~#</div>
+        <ul class="nav-links">
+            <li><a href="#about" class="active">/about</a></li>
+            <li><a href="#experience">/experience</a></li>
+            <li><a href="#skills">/skills</a></li>
+            <li><a href="#contact">/contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-button red"></div>
+                        <div class="terminal-button yellow"></div>
+                        <div class="terminal-button green"></div>
+                        <div class="terminal-title">bash - aditya@server:~</div>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="prompt">aditya@server:~$</span> whoami</p>
+                        <p class="output highlight">Aditya Verma</p>
+
+                        <p><span class="prompt">aditya@server:~$</span> cat info.txt</p>
+                        <p class="output">
+                            Role=Linux System Administrator<br>
+                            Experience=3+ Years<br>
+                            Status=Actively Managing Servers
+                        </p>
+
+                        <p><span class="prompt">aditya@server:~$</span> ./start_portfolio.sh</p>
+                        <p class="output loading">Loading infrastructure... <span class="blink">_</span></p>
+                    </div>
+                </div>
+
+                <div class="hero-text">
+                    <h1 class="glitch-text" data-text="Aditya Verma">Aditya Verma</h1>
+                    <h2 class="role">Linux System Administrator</h2>
+                    <p class="bio">Passionate about optimizing server environments, ensuring high availability, and
+                        automating infrastructure. With over 3 years of hands-on experience navigating the command line
+                        and managing enterprise Linux architecture.</p>
+                    <div class="action-buttons">
+                        <a href="#contact" class="btn btn-primary">Ping Me <i class='bx bx-terminal'></i></a>
+                        <a href="#experience" class="btn btn-secondary">View Logs <i class='bx bx-list-ul'></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <h2 class="section-title"><span>#</span> Experience logs</h2>
+
+                <div class="timeline">
+                    <!-- Grass Solutions -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Linux System Administrator</h3>
+                            <span class="timeline-date">Grass Solutions Pvt Ltd | 1 Year</span>
+                            <ul class="duties">
+                                <li>Configured, optimized, and maintained enterprise Linux servers (RHEL/Ubuntu) to
+                                    ensure high availability and performance.</li>
+                                <li>Implemented shell scripts to automate routine administrative tasks, backups, and
+                                    system monitoring.</li>
+                                <li>Deployed and managed Docker containers for localized development and testing
+                                    environments.</li>
+                                <li>Managed user accounts, permissions, and security policies centrally.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Citius BPO -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>System Administrator</h3>
+                            <span class="timeline-date">Citius BPO Pvt Ltd | 1.5 Years</span>
+                            <ul class="duties">
+                                <li>Managed network infrastructure and provided tier-2 support for Linux-based systems
+                                    in a high-volume BPO environment.</li>
+                                <li>Monitored system health metrics and network performance using tools like
+                                    Zabbix/Nagios, resolving bottlenecks proactively.</li>
+                                <li>Configured and maintained LAMP stacks for internal portals and ticketing systems.
+                                </li>
+                                <li>Ensured data integrity through regular automated backups and disaster recovery
+                                    planning.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Shreyas Infotech -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>IT Support / Junior SysAdmin</h3>
+                            <span class="timeline-date">Shreyas Infotech | 6 Months</span>
+                            <ul class="duties">
+                                <li>Assisted in the deployment and configuration of basic network services (DNS, DHCP).
+                                </li>
+                                <li>Provided hardware and software troubleshooting for Linux workstations and basic
+                                    server setups.</li>
+                                <li>Maintained IT inventory, user access logs, and documentation for infrastructure
+                                    setups.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title"><span>#</span> Core_capabilities</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class='bx bxl-tux'></i></div>
+                        <h3>OS & Environments</h3>
+                        <p>RHEL, CentOS, Ubuntu, Debian, Alpine, Bash/Zsh</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class='bx bx-network-chart'></i></div>
+                        <h3>Networking & Security</h3>
+                        <p>TCP/IP, DNS, DHCP, SSH, iptables, firewalld, OpenVPN, SSL/TLS</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class='bx bx-server'></i></div>
+                        <h3>Web & App Servers</h3>
+                        <p>Apache, Nginx, Tomcat, HAProxy, Load Balancing</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class='bx bx-cube-alt'></i></div>
+                        <h3>Virtualization & Containers</h3>
+                        <p>Docker, Docker Compose, VMware, KVM</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class='bx bx-code-block'></i></div>
+                        <h3>Automation</h3>
+                        <p>Bash Scripting, Cron, basic Ansible</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class='bx bx-line-chart'></i></div>
+                        <h3>Monitoring</h3>
+                        <p>Nagios, Zabbix, Prometheus, Grafana</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title"><span>#</span> Establish_connection</h2>
+
+                <div class="contact-card">
+                    <p class="contact-desc">Ready to handle your server infrastructure? Send a packet my way.</p>
+
+                    <div class="contact-links">
+                        <a href="mailto:ver.aditya141294@gmail.com" class="contact-link">
+                            <i class='bx bx-envelope'></i> ver.aditya141294@gmail.com
+                        </a>
+                        <a href="tel:+918983736614" class="contact-link">
+                            <i class='bx bx-phone'></i> +91 8983736614
+                        </a>
+                        <a href="#" class="contact-link">
+                            <i class='bx bxl-linkedin-square'></i> linkedin.com/in/aditya-verma
+                        </a>
+                        <a href="#" class="contact-link">
+                            <i class='bx bxl-github'></i> github.com/aditya-sysadmin
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>System Uptime: <span id="uptime">0 days, 00:00:00</span> | Load Average: 0.15, 0.05, 0.01</p>
+            <p>© 2026 Aditya Verma. Built with precision and a terminal.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple uptime counter
+        let seconds = 0;
+        setInterval(() => {
+            seconds++;
+            const days = Math.floor(seconds / (3600 * 24));
+            const hrs = Math.floor((seconds % (3600 * 24)) / 3600).toString().padStart(2, '0');
+            const mins = Math.floor((seconds % 3600) / 60).toString().padStart(2, '0');
+            const secs = Math.floor(seconds % 60).toString().padStart(2, '0');
+            document.getElementById('uptime').innerText = `${days} days, ${hrs}:${mins}:${secs}`;
+        }, 1000);
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
